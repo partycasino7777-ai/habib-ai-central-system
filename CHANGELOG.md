@@ -2,6 +2,58 @@
 
 All notable changes, newest first. Dates in `YYYY-MM-DD`.
 
+## [1.1.0] — 2026-12-02 — 2D Cartoon Animation skill installed
+
+First skill installed through the Universal Skill Installer flow
+(Inspect → Security check → Compatibility → Install → Test → Document
+→ Report). Installed and pushed to GitHub the same day (v1.1.0 commit).
+
+**Added (23 new files under `skills/`):**
+
+- `skills/2d-cartoon-animation/` — Bangla Story Video Builder:
+  MP3 narration + SRT subtitles → 1080×1920, 30 fps, H.264 MP4
+  2D cartoon video via the bundled Remotion template.
+- `skills/2d-cartoon-animation/SKILL.md` — the skill, verbatim from
+  the supplied Skill File (mission, workflow, Reference Style Bible,
+  framing/character bible).
+- `skills/2d-cartoon-animation/DIRECTOR.md` — the Bengali director
+  instruction, verbatim (2D Cartoon Animation Director / Storyboard /
+  Visual Continuity rules).
+- `skills/2d-cartoon-animation/template/` — the Remotion project,
+  verbatim (18 files: `src/*.tsx/ts`, `tools/make_rms.py`,
+  `gen-sfx.mjs`, `package.json`, `tsconfig.json`), except one name
+  redacted — see below.
+- `skills/2d-cartoon-animation/README.md` — what the skill does,
+  inputs/outputs, requirements, workflow, limitations, where it fits
+  in HABIB AI (content/video production).
+- `skills/2d-cartoon-animation/SECURITY-CHECK.md` — full inspection
+  report.
+- `skills/README.md` — skill index (1 skill listed). No registry file
+  was created: none exists in `installer/`, and the index is enough.
+
+**Security verdict: SAFE.** All 19 source files read fully. No network
+calls, no eval/exec of remote code, no credentials, no hidden files,
+no binaries. Two findings, both benign and explained in
+`SECURITY-CHECK.md`: `tools/make_rms.py` runs local `ffmpeg` on a
+user-supplied file (no shell, no network); `src/chrome.tsx` has an
+inline data-URI SVG noise texture (feTurbulence only, no script).
+
+**Personal info:** one name in a code-comment example in
+`template/src/data.ts` was replaced with `CHANGE_ME` — the only
+deviation from the supplied files. No emails, phone numbers, or tokens
+found. The sample story characters are fictional example data.
+
+**Tests (static only):** `py_compile` on `tools/make_rms.py` OK;
+`node --check` on `gen-sfx.mjs` (result in the install report);
+scheduler still compiles; no empty installed files; no existing repo
+file was overwritten (only `CHANGELOG.md` was appended to).
+
+**Limitations:** installing renders no video. Rendering needs the
+user's MP3 + SRT, Node.js 18+, FFmpeg, Python + NumPy, Chromium and
+Bengali fonts, plus `npm install` in a copy of the template — none of
+that was run or verified here. The bundled sample story (~59 s) must
+be replaced per new story.
+
 ## [1.0.1] — 2026-12-02 — Privacy redaction (public repo)
 
 Removed all personal account information from the public files, so the
