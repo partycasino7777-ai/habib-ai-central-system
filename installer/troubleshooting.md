@@ -28,7 +28,7 @@ never push the next version over a problem you have not understood.
 | Publish button / submit disabled | Account not confirmed, payout info not set, or platform rule | Report it as blocked with the remedy; he completes the step himself. Never work around it with another account. |
 | Post published but no live URL | Processing not finished | Wait, read it back, then log it. A scheduled/accepted post is not published. |
 | Analytics show nothing | Account not connected, or non-professional account | Record "unavailable" in the report; connect/link the right account with his approval. |
-| "Wrong account" on a platform | Connected identity ≠ his profile (e.g. Facebook Nadiya Sheikh vs Akash Ahammed) | Stop. Ask him which identity/Page to use before any post. |
+| "Wrong account" on a platform | Connected identity ≠ the user's own profile (e.g. the Facebook connector is linked to a different person) | Stop. Ask the user which identity/Page to use before any post. |
 
 ## Still stuck?
 

@@ -2,7 +2,29 @@
 
 All notable changes, newest first. Dates in `YYYY-MM-DD`.
 
-## [1.0.0] — 2026-12-02 — Initial release
+## [1.0.1] — 2026-12-02 — Privacy redaction (public repo)
+
+Removed all personal account information from the public files, so the
+repo is a reusable template for any installation:
+
+- Removed a contributor email address (was in 2 files) and the Adobe
+  support Case ID (was in 2 files) — replaced with `CHANGE_ME`.
+  (The removed values are not quoted here, so this changelog does
+  not re-expose them.)
+- Replaced account-specific names, handles and usernames with generic
+  placeholders (`CHANGE_ME`, `your-fiverr-username`,
+  `@your_business_handle`, `Your Full Name`) in 10 files, 36 replacements
+  plus section rewrites — the identity-mismatch, Adobe duplicate-rule
+  and approval-gate lessons are kept, the real identities are not.
+- The GitHub repo owner (`partycasino7777-ai`) is kept where the repo's
+  own URL/links need it — GitHub already makes the owner public.
+- No passwords, tokens, API keys, phone numbers or government IDs were
+  in the files; a full scan of all 47 files confirmed that.
+- **History note:** the email is still present in the earlier commit
+  `c7a0bd8e` on `main`. A new clean commit does not rewrite that history.
+  See `security/security-policy.md` for the only safe ways to purge it.
+
+## [1.0.0] — 2026-12-02 — Initial release (pushed to GitHub the same day)
 
 First complete, installable release of HABIB AI — Autonomous AI Business
 Manager, built as the MASTER SKILL & UNIVERSAL DEPLOYMENT SYSTEM
@@ -49,8 +71,11 @@ requested 2026-12-02.
 
 **Known limitations at release:**
 
-- Repository does not exist on GitHub yet — creation is a manual user
-  step (see `INSTALL.md` step 1). Nothing has been pushed yet.
+- Repository created on GitHub 2026-12-02 (public, `main`) and pushed
+  the same day — commit `c7a0bd8e`, 47 files, verified by reading them
+  back from GitHub. The Muse GitHub App token still cannot *create*
+  a repo (403); creation was done in the browser, then the App was
+  installed with access to this repo only.
 - Several platforms not connected yet (see `accounts/account-setup.md`).
 - Video generation unavailable in this account's region — not retried.
 - No skill has been installed through the importer yet; the registry

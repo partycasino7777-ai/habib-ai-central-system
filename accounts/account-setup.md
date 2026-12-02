@@ -20,8 +20,8 @@ platform. A row marked TBD is a task, not a fact.
 | Item | Value (original install, 2026-12-02) |
 |---|---|
 | Account | `partycasino7777-ai` |
-| Repo | `habib-ai-central-system` — **not yet created on GitHub**. Creation is a manual user step (see `INSTALL.md` step 1): the Muse GitHub App token cannot create repos (`403 Resource not accessible by integration`, verified 2026-12-02). |
-| Next step | User creates the repo (public, `main`), selects it at github.com/apps/meta-muse-ai/installations/new, then the file set is pushed and read back to verify. |
+| Repo | `habib-ai-central-system` — created on GitHub 2026-12-02 (public, `main`) and pushed with the full file set. Note for a new install: the Muse GitHub App token cannot create repos (`403 Resource not accessible by integration`, verified 2026-12-02) — create the repo by hand and select it at github.com/apps/meta-muse-ai/installations/new (see `INSTALL.md`). |
+| Next step | Re-verify the repo URL and branch in your own installation. |
 
 ## YouTube
 
@@ -35,19 +35,19 @@ platform. A row marked TBD is a task, not a fact.
 
 | Item | Value |
 |---|---|
-| User's own profile | **Akash Ahammed** (confirmed as his own account) |
-| Connector-linked account | **Nadiya Sheikh** |
-| ⚠️ Warning | **Different people.** Do not publish business content on Facebook until he confirms which identity / Page to use. Publishing now would post as the wrong person. |
-| Action needed | User confirms: publish as Akash Ahammed, as a Page, or stop using the connector identity for business posts. |
+| User's own profile | **CHANGE_ME** (your own Facebook profile name — confirm it first) |
+| Connector-linked account | **CHANGE_ME** (the identity the connector is actually linked to) |
+| ⚠️ Warning | **If these are different people, do not publish.** Do not publish business content on Facebook until the user confirms which identity / Page to use. Publishing now would post as the wrong person. |
+| Action needed | User confirms: publish as their own profile, as a Page, or stop using the connector identity for business posts. |
 
 ## Instagram
 
 | Item | Value |
 |---|---|
-| Business account | **@2habiburrahman11** (created 2026-11-25, Md Habibur Rahman) |
-| Connector-linked accounts | `nadiya957312` and `mdhabibur92296` — both non-professional |
-| ⚠️ Warning | **@2habiburrahman11 is NOT in the connected list.** Do not publish until he confirms the business account or links it via Meta Accounts Center. |
-| Action needed | User confirms the business account, or links @2habiburrahman11. |
+| Business account | **@your_business_handle** (your professional Instagram account — fill in your own) |
+| Connector-linked accounts | `CHANGE_ME` and `CHANGE_ME` — fill in the accounts actually connected in your installation |
+| ⚠️ Warning | **If your business account is NOT in the connected list, do not publish.** Do not publish until the user confirms the business account or links it via Meta Accounts Center. |
+| Action needed | User confirms the business account, or links it via Meta Accounts Center. |
 
 ## TikTok
 
@@ -61,18 +61,18 @@ platform. A row marked TBD is a task, not a fact.
 
 | Item | Value |
 |---|---|
-| Account | **None yet.** Signup on 2026-11-25 did not complete (x.com 403; email Continue button did not work; Google chooser showed the wrong account). |
-| Action needed | User finishes signup himself with the correct email ("Use another account" in the Google chooser). No X post until then. |
+| Account | **None yet.** Signup did not complete in the original install. |
+| Action needed | User finishes signup himself with the correct email ("Use another account" in the Google chooser if it shows the wrong account). No X post until then. |
 
 ## Adobe Stock (two accounts — strictly separate)
 
 | Item | Value |
 |---|---|
 | Account A | Active contributor (verified 2026-11-25). Payout/tax not set — he sets them himself at withdrawal time. |
-| Account B (`azlouise@gmail.com`) | Contributor **INACTIVE** under the multiple-accounts policy; exception request submitted 2026-11-30, Case ID `ADB-48296397-F2P0`, reply by email. Nothing uploads there until Adobe grants it. |
+| Account B (`CHANGE_ME`) | Contributor **INACTIVE** under the multiple-accounts policy in the original install; exception request submitted, Case ID `CHANGE_ME`, reply by email. Nothing uploads there until Adobe grants it. Re-verify the status in your own installation. |
 | Duplicate rule | Same file/title/image/vector never to both accounts; singles + set never both to one account. Upload log kept per account. See `marketplaces/adobe-stock.md`. |
 
 ## Other accounts (context only)
 
-- Fiverr: `md_kobir_smm` (Gig 1 + Gig 3 live). Instagram @2habiburrahman11 promotes the Fiverr gigs.
+- Fiverr: `your-fiverr-username` (fill in your own gigs). Instagram `@your_business_handle` promotes the Fiverr gigs.
 - Video generation: not available in this account's region — do not retry.

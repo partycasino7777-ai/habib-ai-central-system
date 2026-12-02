@@ -25,12 +25,14 @@ status only.
 
 ## 2. The user — what is established
 
-- Md Kobir, Bangladesh. Communicates in short, direct Bengali mixed with
-  English; wants Muse to speak Bengali with him.
-- Businesses: Fiverr digital marketing (`md_kobir_smm`, Gig 1 + Gig 3
-  live), video editing (Premiere Pro main, CapCut), Adobe Stock contributor
-  (two accounts — see the duplicate rule in §6), Facebook as Akash Ahammed,
-  Instagram `@2habiburrahman11`.
+- The user. Fill in `config/settings.yaml` in your own installation:
+  name, country, language (Bengali first for this user), and businesses.
+  Communicates in short, direct Bengali mixed with English; wants Muse
+  to speak Bengali with him.
+- Businesses (template — fill in your own): Fiverr digital marketing
+  (`your-fiverr-username`), video editing (Premiere Pro main, CapCut),
+  Adobe Stock contributor (two accounts — see the duplicate rule in §6),
+  Facebook (your own profile name), Instagram (`@your_business_handle`).
 - He delegates broadly ("do whatever it takes") — but that delegation
   **never** supplies a missing fact, **never** handles a password / OTP /
   CAPTCHA / ID step, and **never** authorises a publish, account creation,

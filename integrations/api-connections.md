@@ -14,8 +14,8 @@ notes; the values below are the *original* installation's status on
 | Service | Original install, 2026-12-02 | What it can do when connected |
 |---|---|---|
 | GitHub (`partycasino7777-ai`) | Connected | Repo read/write (cannot create repos — 403, see `INSTALL.md`) |
-| Facebook | Connected as **Nadiya Sheikh** — NOT his profile | Read/post — but see the identity warning in `platforms/facebook.md` |
-| Instagram | Connected: `nadiya957312`, `mdhabibur92296` (non-professional) | Read/post/insights (limited) — `@2habiburrahman11` NOT connected |
+| Facebook | Connected as **CHANGE_ME** — verify it is the user's own profile, not a different person | Read/post — but see the identity warning in `platforms/facebook.md` |
+| Instagram | Connected: `CHANGE_ME`, `CHANGE_ME` (non-professional) | Read/post/insights (limited) — `@your_business_handle` NOT connected in the original install; re-verify in yours |
 | YouTube / vidIQ | Not connected | Research/keywords/analytics when connected; vidIQ cannot publish |
 | TikTok | None | — |
 | X | None | — |

@@ -39,10 +39,10 @@ untested time a guess.
 
 ## Rules specific to this platform
 
-- **Identity warning (verified 2026-12-02):** his own profile is
-  **Akash Ahammed**; the connector-linked Facebook account is
-  **Nadiya Sheikh** — different people. **Do not publish business
-  content on Facebook until he confirms which identity / Page to use.**
+- **Identity warning:** always check that the connector-linked Facebook
+  account is the user's own profile. In the original install (verified
+  2026-12-02) they were different people. **Do not publish business
+  content on Facebook until the user confirms which identity / Page to use.**
   Publishing now would post as the wrong person.
 - Reels: Public, his real face, his own music, his Bengali caption,
   English text inside the video. Report only a verified live link.

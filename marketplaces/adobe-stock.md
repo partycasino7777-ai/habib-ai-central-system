@@ -11,10 +11,12 @@ next) and reported per account, without mixing data.
 
 - Account A: active contributor (verified 2026-11-25). Payout/tax
   not set — he sets them himself at withdrawal time.
-- Account B (`azlouise@gmail.com`): contributor flagged **INACTIVE**
-  under Adobe's multiple-accounts policy; exception request submitted
-  2026-11-30, Case ID `ADB-48296397-F2P0`, reply by email. Nothing can
-  be uploaded to it until Adobe grants the exception.
+- Account B (`CHANGE_ME` — your second contributor account's email):
+  contributor flagged **INACTIVE** under Adobe's multiple-accounts
+  policy in the original install; exception request submitted,
+  Case ID `CHANGE_ME`, reply by email. Nothing can be uploaded to
+  it until Adobe grants the exception. Re-verify the status in
+  your own installation before any upload.
 
 Account status changes — re-check before any upload. Never upload to
 an inactive account, never "try it and see".

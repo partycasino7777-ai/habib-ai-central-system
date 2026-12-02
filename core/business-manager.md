@@ -11,9 +11,8 @@ important is forgotten.
 
 ## The businesses (one system, several lines)
 
-1. **Fiverr digital marketing** — `md_kobir_smm`; Gig 1 (Facebook +
-   Instagram marketing strategy) and Gig 3 (content calendar) live.
-   Gig 2 (SEO) not created — skill unconfirmed. No guaranteed
+1. **Fiverr digital marketing** — `your-fiverr-username`; fill in your
+   own gigs in `config/settings.yaml`. No guaranteed
    followers / sales / ranking, ever.
 2. **Video editing** — Premiere Pro (main), CapCut; practice/sample
    projects only, labelled as samples, never as paid client work.

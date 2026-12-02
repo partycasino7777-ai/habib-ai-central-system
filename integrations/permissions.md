@@ -13,7 +13,7 @@ permission grant.
 - [ ] GitHub repo access (which repo, read/write?) — selected by the
   user at github.com/apps/meta-muse-ai/installations/new
 - [ ] Gmail / Google account access (which account, what scope?)
-- [ ] Facebook connector (which identity? — see the Nadiya Sheikh
+- [ ] Facebook connector (which identity? — see the identity-mismatch
   warning in `platforms/facebook.md`)
 - [ ] Instagram connector (which accounts?)
 - [ ] YouTube / vidIQ (connected? what can it do?)

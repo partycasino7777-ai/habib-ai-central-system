@@ -7,8 +7,8 @@
 
 # ব্যবহারকারী (user) — শুধু নাম/পরিচয়, কোনো গোপন তথ্য নয়
 user:
-  name: "CHANGE_ME"            # যেমন: Md Habibur Rahman
-  display_name: "CHANGE_ME"    # যেমন: Akash Ahammed (Facebook)
+  name: "CHANGE_ME"            # যেমন: Your Full Name
+  display_name: "CHANGE_ME"    # যেমন: Your Name (Facebook profile)
   language: "bn"               # bn = বাংলা (প্রধান ভাষা), en = English
   content_languages: ["bn", "en"]
   timezone: "Asia/Dhaka"       # ব্যবহারকারীর timezone
@@ -30,11 +30,11 @@ platforms:
     status: "not_confirmed"
   facebook:
     enabled: false
-    account: "CHANGE_ME"       # যেমন: Akash Ahammed — যাচাই করে লিখুন
+    account: "CHANGE_ME"       # যেমন: your Facebook profile name — যাচাই করে লিখুন
     status: "not_confirmed"
   instagram:
     enabled: false
-    account: "CHANGE_ME"       # যেমন: "@2habiburrahman11"
+    account: "CHANGE_ME"       # যেমন: "@your_business_handle"
     status: "not_confirmed"
   tiktok:
     enabled: false

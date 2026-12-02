@@ -38,11 +38,12 @@ from real data.
 
 ## Rules specific to this platform
 
-- **Account warning (verified 2026-12-02):** the business account
-  is **@2habiburrahman11**, but it is **not** in the connected list
-  (connected: `nadiya957312`, `mdhabibur92296`, both non-professional).
-  Do not publish until he confirms the business account or links
-  @2habiburrahman11 via Meta Accounts Center.
+- **Account warning:** in the original install (verified 2026-12-02)
+  the business account (`@your_business_handle`) was **not** in the
+  connected list (connected accounts were non-professional).
+  Do not publish until the user confirms the business account or links
+  it via Meta Accounts Center. Re-verify the connected list in your
+  own installation.
 - Non-professional accounts have limited insights — say so when
   analytics are unavailable.
 - Link in bio: update only through the app / his instruction; web
