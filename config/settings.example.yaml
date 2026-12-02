@@ -1,0 +1,69 @@
+# HABIB AI — settings example (EXAMPLE ONLY — copy to settings.yaml)
+# ================================================================
+# এই ফাইলে আসল কোনো তথ্য লিখবেন না। এটি শুধু উদাহরণ।
+# নিজের কপি বানান:  cp config/settings.example.yaml config/settings.yaml
+# settings.yaml কখনো GitHub-এ যাবে না (.gitignore দেখুন)।
+# পাসওয়ার্ড / টোকেন / API key এখানে কখনো লিখবেন না — CHANGE_ME-ও নয়।
+
+# ব্যবহারকারী (user) — শুধু নাম/পরিচয়, কোনো গোপন তথ্য নয়
+user:
+  name: "CHANGE_ME"            # যেমন: Md Habibur Rahman
+  display_name: "CHANGE_ME"    # যেমন: Akash Ahammed (Facebook)
+  language: "bn"               # bn = বাংলা (প্রধান ভাষা), en = English
+  content_languages: ["bn", "en"]
+  timezone: "Asia/Dhaka"       # ব্যবহারকারীর timezone
+
+# সিস্টেম (system)
+system:
+  name: "HABIB AI"
+  version: "1.0.0"
+  daily_target_items: 3        # প্রতিদিন ৩–৪টি ভালো কনটেন্ট (মান আগে)
+  report_language: "bn"        # দৈনিক রিপোর্ট বাংলায়
+
+# প্ল্যাটফর্ম (platforms) — কোনটি ব্যবহার করবেন, কোন অ্যাকাউন্টে
+# status: planned | connected | not_connected | not_confirmed
+# অ্যাকাউন্ট শুধু নাম/handle দিয়ে লিখুন — পাসওয়ার্ড কখনো নয়।
+platforms:
+  youtube:
+    enabled: false
+    account: "CHANGE_ME"       # চ্যানেলের নাম/URL — না জানলে CHANGE_ME
+    status: "not_confirmed"
+  facebook:
+    enabled: false
+    account: "CHANGE_ME"       # যেমন: Akash Ahammed — যাচাই করে লিখুন
+    status: "not_confirmed"
+  instagram:
+    enabled: false
+    account: "CHANGE_ME"       # যেমন: "@2habiburrahman11"
+    status: "not_confirmed"
+  tiktok:
+    enabled: false
+    account: "CHANGE_ME"
+    status: "not_confirmed"
+  x:
+    enabled: false
+    account: "CHANGE_ME"
+    status: "not_confirmed"
+
+# মার্কেটপ্লেস (marketplaces) — Adobe-র দুই অ্যাকাউন্ট আলাদা রাখুন
+marketplaces:
+  adobe_stock:
+    enabled: false
+    # account_a / account_b: শুধু ইমেইল/নাম + স্ট্যাটাস। আলাদা asset set।
+    account_a: "CHANGE_ME"     # active contributor
+    account_b: "CHANGE_ME"     # inactive — exception pending হলে তাই লিখুন
+  shutterstock:
+    enabled: false
+  envato:
+    enabled: false
+
+# প্রকাশনার নিয়ম (publishing) — বদলাবেন না, এগুলো সুরক্ষা নিয়ম
+publishing:
+  require_approval: true       # অনুমতি ছাড়া প্রকাশ নয় — সবসময় true
+  require_live_url_check: true # লাইভ লিংক পড়ে যাচাই না করে "প্রকাশিত" নয়
+  ai_disclosure_adobe: true    # Adobe-তে AI কনটেন্টে disclosure বাধ্যতামূলক
+
+# সময়সূচি (schedule) — Muse cron-এর সময় ব্যবহারকারী অনুমোদন দিলে বসবে
+schedule:
+  daily_run_time: "CHANGE_ME"  # যেমন: "08:52" — অনুমোদন ছাড়া বসাবেন না
+  timezone: "Asia/Dhaka"

@@ -1,0 +1,37 @@
+# HABIB AI — never commit secrets, credentials, or personal data.
+# (Public repo: anything committed here is visible to everyone.)
+
+# Own configuration (copy of settings.example.yaml, filled with real values)
+config/settings.yaml
+config/*.local.yaml
+config/*.local.yml
+
+# Secrets of any kind
+.env
+.env.*
+*.env
+*.pem
+*.key
+credentials.json
+credentials*.json
+*secret*
+*token*.json
+cookies.txt
+
+# Personal / per-installation data — each install keeps its own
+reports/20*.md
+!reports/daily-report-template.md
+accounts/*.private.md
+
+# Media and large working files (not in git)
+*.mp4
+*.mov
+*.psd
+*.aep
+content/assets/uploads/
+
+# OS / editor noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
