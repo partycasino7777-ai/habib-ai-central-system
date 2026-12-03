@@ -128,7 +128,15 @@ security/     security-policy, code-review
 reports/      daily-report-template (Bengali)
 config/       settings.example.yaml   (example values only — CHANGE_ME)
 accounts/     account-setup
+skills/       2d-cartoon-animation, golpo-karkhana-daily-cartoon-system
 ```
+
+## Installed skills
+
+| Skill | What it does |
+|---|---|
+| [2D Cartoon Animation](skills/2d-cartoon-animation/README.md) | Bangla Story Video Builder — MP3 narration + SRT subtitles → 1080×1920 30 fps H.264 MP4 2D cartoon video via the bundled Remotion template. Installed 2026-12-02 (v1.1.0), verdict SAFE. |
+| [Golpo Karkhana Daily Cartoon System](skills/golpo-karkhana-daily-cartoon-system/README.md) | The complete daily operation on one fixed clock — Fiverr/Upwork client work + client hunting (US first, then UK, Bangladesh excluded), Adobe Stock + TikTok/Instagram setup, one new original Bangla cartoon video per day (SSOFTOONS-style 2D, pure-Bengali library voices the user picks), posted to YouTube Shorts / Facebook Reels / TikTok at 8 PM BST, one verified Bengali daily report at 9:30 PM BST. Installed 2026-12-03 (v1.2.0), verdict SAFE. |
 
 ## Safety — the non-negotiable rules
 

@@ -72,3 +72,26 @@ department by the Universal Skill Importer — never two, never nowhere.
   followers, no re-uploads, no casino/juwa, no guaranteed-income claims.
 - Video generation is unavailable in this account's region — do not retry
   it; use real footage, photos or edited images.
+
+## 6. Installed skills
+
+Skills installed through the Universal Skill Installer flow live in
+`skills/<skill-name>/` — see `skills/README.md`. Each has its own
+`README.md` and `SECURITY-CHECK.md`. Never overwrite an existing file
+when installing; new skills go in new folders only.
+
+- **2D Cartoon Animation** (`skills/2d-cartoon-animation/`, v1.1.0,
+  2026-12-02, SAFE) — Bangla Story Video Builder: MP3 narration + SRT
+  subtitles → 1080×1920, 30 fps, H.264 MP4 2D cartoon video via the
+  bundled Remotion template. The rendering engine.
+- **Golpo Karkhana Daily Cartoon System**
+  (`skills/golpo-karkhana-daily-cartoon-system/`, v1.2.0, 2026-12-03,
+  SAFE) — the complete daily operation on one fixed clock: Fiverr/Upwork
+  client work + client hunting (US first, then UK, Bangladesh excluded)
+  in the morning, Adobe Stock + TikTok/Instagram at midday, one new
+  original Bangla cartoon video built in the afternoon (SSOFTOONS-style
+  2D, pure-Bengali library voices the user picks), posted to YouTube
+  Shorts / Facebook Reels / TikTok at 8 PM BST, comments 8–9 PM, one
+  verified Bengali daily report at 9:30 PM BST. Read its `SKILL.md`
+  first — it is a complete standalone guide for a fresh Muse. It drives
+  the 2D Cartoon Animation skill for rendering.

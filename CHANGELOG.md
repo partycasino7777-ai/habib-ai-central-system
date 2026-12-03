@@ -2,6 +2,61 @@
 
 All notable changes, newest first. Dates in `YYYY-MM-DD`.
 
+## [1.2.0] — 2026-12-03 — Golpo Karkhana Daily Cartoon System skill installed
+
+Second skill installed through the Universal Skill Installer flow
+(Inspect → Security check → Compatibility → Install → Test → Document
+→ Report). Installed and pushed to GitHub the same day (v1.2.0 commit).
+
+**Added (9 new files):**
+
+- `skills/golpo-karkhana-daily-cartoon-system/` — the complete daily
+  operation on one fixed clock (CONFIRMED FINAL): Fiverr/Upwork client
+  work + client hunting in the morning, Adobe Stock + TikTok/Instagram
+  setup at midday, one new original Bangla cartoon moral-story video
+  built in the afternoon (SSOFTOONS-style 2D, Remotion + Rhubarb
+  lip-sync, pure-Bengali library voices the user picks), posted to
+  YouTube Shorts / Facebook Reels / TikTok at 8 PM BST, comments 8–9 PM,
+  one verified Bengali daily report at 9:30 PM BST.
+- `skills/golpo-karkhana-daily-cartoon-system/SKILL.md` — the complete
+  standalone guide (§0–§19.7): setup, fixed daily clock + parallel
+  income paths, trend research, story writing, character design sheet,
+  voice rules (library only, pure Bangladeshi Bengali, sample approval),
+  Rhubarb lip-sync, captions/hook/poster/end card, music + ambience,
+  rendering, QC + pre-post check, upload, daily report (18-field
+  template), title/description/hashtag templates, posting timetable,
+  viral research, failure handling, hard rules, client outreach with
+  templates A/B/D (Template C retired — Bangladesh excluded from
+  client hunting) + Facebook hunting.
+- `skills/golpo-karkhana-daily-cartoon-system/DIRECTOR.md` — the Bengali
+  director instruction for the daily operator.
+- `skills/golpo-karkhana-daily-cartoon-system/checklists/daily-checklist.md`
+  and `checklists/pre-post-checklist.md` — the day's checklist in clock
+  order and the 7:30 PM no-double / no-restriction check.
+- `skills/golpo-karkhana-daily-cartoon-system/templates/story-template.md`
+  — the worked-example story "হারানো মানিব্যাগ" (full 10-line script +
+  90–120 s extension + title/description/hashtags).
+- `skills/golpo-karkhana-daily-cartoon-system/templates/daily-report-template.md`
+  — the 18-field daily-report template.
+- `skills/golpo-karkhana-daily-cartoon-system/README.md` — what the skill
+  does, files, clock, hard rules, inputs, rendering, where it fits.
+- `skills/golpo-karkhana-daily-cartoon-system/SECURITY-CHECK.md` — full
+  inspection report, verdict SAFE (Markdown/docs only, no executable
+  code; redaction grep clean).
+- `installer/manifests/2026-12-03-golpo-karkhana-daily-cartoon-system.json`
+  — install manifest (validated with `validate-install.py`).
+
+**Updated:** `SKILL.md` (new §6 Installed skills), `README.md` (new
+Installed skills table + `skills/` in the file map), `skills/README.md`
+(new skill row).
+
+**Hard rules recorded in the skill:** client hunting targets US clients
+first, then UK, then other non-Bangladesh countries — Bangladesh is
+EXCLUDED from client hunting (cartoon audience stays Bangladeshi);
+max 5 outreach messages/day TOTAL across all channels; no message
+without showing the user the draft first; video build waits on his
+voice pick; no personal data in the repo.
+
 ## [1.1.0] — 2026-12-02 — 2D Cartoon Animation skill installed
 
 First skill installed through the Universal Skill Installer flow
