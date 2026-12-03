@@ -57,6 +57,11 @@ max 5 outreach messages/day TOTAL across all channels; no message
 without showing the user the draft first; video build waits on his
 voice pick; no personal data in the repo.
 
+**Fix (same day, 2026-12-03):** §15 Reels time reconciled with the
+fixed clock (§2/§12) — Reels 8:30 PM daily; the Tue/Thu/Sat 8 PM
+overlap (Short + Long both due) is flagged in §15 as UNRESOLVED
+pending his stagger answer, with a hold rule until he answers.
+
 ## [1.1.0] — 2026-12-02 — 2D Cartoon Animation skill installed
 
 First skill installed through the Universal Skill Installer flow

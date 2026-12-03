@@ -768,7 +768,9 @@ procedure; that skill is the engine.
 7. **Render:** render the composition with Remotion using H.264.
    Monitor the render process until it completes — do not report
    completion while it is still running. Normalise audio to a
-   suitable social-video level, encode AAC audio, and ensure the MP4
+   suitable social-video level (the rendering skill's default final
+   loudness is ≈ −14 LUFS; this skill's v3 target is −12 to −10 LUFS
+   — see §9 / §11), encode AAC audio, and ensure the MP4
    is web-optimised. Output: 1080 × 1920, 30 fps, H.264 MP4.
 8. **If rendering fails:** explain the failure and give the logs or
    the most useful diagnostic — never claim success. See §17.
@@ -974,10 +976,10 @@ video).
 | Platform | Format | How often | When (BST) |
 |---|---|---|---|
 | YouTube Shorts | 60 s, 1080×1920 9:16, 30 fps | 1 / day | **8:00 PM** |
-| Facebook Reels | 60 s, 1080×1920 9:16, 30 fps | 1 / day (Option A) | **8:00 PM** (post first on YouTube, then Reels 8:30 PM on Long days — see below) |
+| Facebook Reels | 60 s, 1080×1920 9:16, 30 fps | 1 / day (Option A) | **8:30 PM** |
 | Facebook full-story | 90–120 s | 3 / week (Tue / Thu / Sat) | **8:30 PM** |
 | TikTok | 60 s, 1080×1920 9:16, 30 fps | 1 / day | **9:00 PM** |
-| YouTube Long | 5–10 min | 3 / week (Tue / Thu / Sat) | **8:00 PM** |
+| YouTube Long | 5–10 min | 3 / week (Tue / Thu / Sat) | **8:00 PM** (takes the 8 PM YouTube slot — see the Long-day note below) |
 
 Rules of the timetable:
 - **Option A (current rule): 1 Reel / Short per day.** Option B
@@ -987,9 +989,16 @@ Rules of the timetable:
   2026): 2–4 posts/week gets the best per-post results, and 3/day may
   lower per-video views — his rule stands either way.
 - **On Tue / Thu / Sat both a Short and a Long land at 8 PM.**
-  Stagger them: Shorts 8:00 PM, Facebook full-story 8:30 PM, TikTok
-  9:00 PM. Never two videos in the same minute. Do not assume a
-  different stagger unless he has said so.
+  The fixed clock (§2) gives the Long the 8 PM YouTube slot on those
+  days, so the scheme is: YouTube Long 8:00 PM, Facebook Reels 8:00 PM,
+  Facebook full-story 8:30 PM, TikTok 9:00 PM. Never two videos in the
+  same minute on the same platform.
+  **UNRESOLVED — do not guess:** whether the daily YouTube Short goes
+  out at another time on Tue/Thu/Sat was asked of the user and he has
+  not answered. Until he answers, do NOT post a Short to YouTube at
+  8:00 PM on Long days (the Long owns that slot), and do NOT invent a
+  different time for it — a skipped Short is better than two YouTube
+  uploads in the same minute. Ask him once which stagger he wants.
 - **Facebook best times (Bangladesh):** prime 8:00–10:30 PM (the main
   window — Reels at 8 PM); secondary lunch 1:00–2:30 PM (only for an
   extra post). **Never post after 11 PM.**
